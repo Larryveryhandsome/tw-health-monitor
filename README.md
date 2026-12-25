@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="服務每日健康巡檢：程式偷偷停了，它會告訴你" width="100%"></a></p>
+
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-1f7a4a?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Read-only daily check for self-hosted services. Speaks up only when something silently stopped.</sub></p>
+<!-- 門面結束 -->
+
 # tw-health-monitor｜自架服務每日健康巡檢
 
 家裡或店裡那台電腦跑著 LINE bot、爬蟲、排程、備份……某天才發現**它已經停了一個禮拜**。
@@ -8,6 +16,14 @@
 - **不洗版**：同一個異常沒解決時，預設每 72 小時（`renotify_hours`，0＝每次都通知）才提醒一次；新異常馬上通知，好了會推一則「已恢復」。狀態記在 `data/notify_state.json`。
 - **通知失敗不會讓巡檢掛掉**：Discord／LINE 暫時性失敗（連線、429、5xx）會自動重試 3 次，仍失敗就只寫在 `data/last_run.txt`（網址與 token 會遮掉），下次巡檢再補送。
 - 只用 Python 標準庫，不用裝任何套件。
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 檢查什麼
 
