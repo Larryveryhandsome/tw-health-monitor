@@ -137,7 +137,7 @@ class MonitorTest(unittest.TestCase):
         err = io.StringIO()
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(err):
             monitor.main(["--config", str(self.root / "missing.json")])
-        self.assertIn("https://line.me/ti/p/xzHT2IywOM", err.getvalue())
+        self.assertIn("https://line.me/R/ti/p/%40141bvcds", err.getvalue())
 
     def test_example_config_is_valid(self):
         cfg = monitor.load_config(ROOT / "config.example.json")
